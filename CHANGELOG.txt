@@ -1,0 +1,81 @@
+Monochrome Wizard - ban Viet hoa v16
+====================================
+
+Khac v15 (v16): 3 thay doi.
+
+1) Chu trong cac lua chon (nut chon) duoc can giua. Truoc day chu nam sat le trai cua nut vi script cua game tinh vi tri
+   theo "so byte x nua o chu", voi chu Viet con so nay lon hon nut nen bi cat ve 0. Gio moi lua chon (95 lua chon) bat dau
+   bang mot ky tu rong (kanji 侖, khong ve gi ca, rong 1/16 px); exe thay chuoi bat dau bang ky tu do thi cong do rong
+   that cua tung chu roi ve chuoi vao giua man hinh (x = 512). Lua chon dai nhat ~678 px, con vua nut; neu thay no cham
+   vao hoa van o hai dau nut thi bao lai.
+
+2) Sua loi chu bi thut hang xa hon hang tren (loi thoai nhieu dong, vi du hang thu 3 "ca." nam lech trai so voi hang 2).
+   Nguyen nhan: game thut dong n bang do rong cua CHU DAU TIEN cua dong n-1. Dong 2 bat dau bang dau cach thay the
+   (1 byte = 11 px) nen dong 3 chi thut 11 px thay vi 23 px. Gio moi dong tiep theo cua loi thoai/loi nghi bat dau bang
+   chinh ky tu rong 2 byte noi tren (23 px, khong ve rong), nen moi dong deu thut bang nhau, dung duoi chu dau tien sau
+   dau nhay. Phan tuong thuat (khong co dau nhay) khong thut nen khong doi. BackLog cung het lech.
+
+3) Ap dung sheet moi (tai ve luc 21:50 ngay 7/12): 713 o dich thay doi (reo1 68, thomas1 49, thomas3 35, thomas2 30, reo3 27,
+   reo5_seichou 27, op2 17, reo4 17, will4 16, ... bonus_1100DL 139, bonus_poll 140, manual 97). Khong co ky tu moi nao
+   ngoai bang ky tu thay the (char_map_v7.json giu nguyen).
+
+Cac file doi so voi v15: ゲームデータ\MonochromeWizard.exe, ゲームデータ\VNMinchoP.ttf, ゲームデータ\pac\scenario.ypf,
+ゲームデータ\pac\ysbin.ypf (4 file nay phai di cung nhau), cac file chu trong 記念コンテンツ va MonochromeWizard_説明書.txt.
+Neu da cai v15: chep de 4 file dau (hoac chep ca thu muc ゲームデータ, 記念コンテンツ vao thu muc game).
+Thu muc build_data chi de dung lai khi dung ban (bang ky tu thay the va do rong chu); KHONG chep vao game.
+Chua duoc kiem tra tren game that cua ban: da thu trong mot ban sao game rieng (man chon, trang thoai 3 dong, BackLog).
+
+----- v15 -----
+Khac v14: ap dung sheet moi (tai ve luc 21:31 ngay 7/12): 1662 o thay doi. Phan lon la doi dau cau Nhat sang dau thuong:
+"…" thanh "..." (2091 cho), （ ） thanh ( ), ～ thanh ~, ， thanh ",", ＜ ＞ thanh < >, bo "。" o cuoi cau; ngoai ra viet lai
+mot so cau (op1, op2, will2, reo1, reo2...). 5 dong nhan BackLog (backlog_label) da co san trong sheet.
+Dau "/" (reo1 dong 971: "ly do/ly do") khong dung duoc nhu chu thuong: script cua game cat dong tai "/", chi hien tu dau.
+Nen "/" duoc ve bang mot ky tu thay the (來) giong cac dau cau khac: font va exe doi theo (exe chi khac v14 dung 4 byte,
+them 1 muc vao bang do rong). Cac file doi: ゲームデータ\VNMinchoP.ttf, ゲームデータ\MonochromeWizard.exe,
+ゲームデータ\pac\scenario.ypf, ゲームデータ\pac\ysbin.ypf (ten man/ending co ~) va cac file chu trong 記念コンテンツ.
+Neu da cai v14: chep de 4 file tren (exe, ttf, scenario.ypf, ysbin.ypf). Bon file nay phai di cung nhau.
+Thu muc build_data chi de dung lai khi dung ban (bang ky tu thay the char_map_v7.json va do rong chu); KHONG chep vao game.
+
+----- v14 -----
+Khac v13: dich dong "＜選択肢：... ＞" trong man hinh BackLog (dong ghi lai cac lua chon cua nguoi choi). Nhan nay
+nam trong script da bien dich nen truoc day van la tieng Nhat. Gio la "<Lua chon: ...>" ("<Lua chon>" khi chua chon,
+"<Lua chon: chua chon>" khi bo qua). Chi co ゲームデータ\pac\ysbin.ypf thay doi; MonochromeWizard.exe, VNMinchoP.ttf,
+pac\scenario.ypf va cac file khac giong het v13.
+Neu da cai v13: chi can chep de pac\ysbin.ypf.
+Chua sua: phan chu cua lua chon duoc game ghep luc chay, nen o BackLog mot lua chon dai co the bi cat giua tu o le phai.
+Neu muon giu cac dong nay khi tai lai sheet: them 5 dong "backlog_label" (id 76-80) vao tab System cua Google Sheet
+(co san trong MonochromeWizard_translation_sheet_v14.xlsx).
+
+----- v13 -----
+Khac v12: ap dung ban dich moi (sheet tai ve luc 20:41 ngay 7/12): 24 o thay doi - bo dau phay sau "..." o 19 cau, viet lai
+3 cau o op1, va 3 dong nhap ten (op_senntaku) chuyen sang tieng Anh khong co dau nhay. Chi co ゲームデータ\pac\scenario.ypf
+thay doi; MonochromeWizard.exe, VNMinchoP.ttf, pac\ysbin.ypf va cac file khac giong het v12.
+Neu da cai v12: chi can chep de pac\scenario.ypf.
+
+Khac v11 (v12): dau ba cham … duoc ve theo kieu Latin (3 cham nam tren duong chu, khong con nam giua dong theo kieu Nhat)
+va hep lai khoang 16 px thay vi ca mot o. Vi do rong thay doi nen cac file sau doi theo:
+ゲームデータ\VNMinchoP.ttf, ゲームデータ\MonochromeWizard.exe, ゲームデータ\pac\scenario.ypf (cac cho xuong dong tinh lai).
+pac\ysbin.ypf va cac file khac giong het v11.
+
+Khac v10 (v11): dau ngoac 「 」 cua loi thoai duoc ve thanh dau nhay kep " ". Game can ky tu 「 trong script de nhan ra
+ten nguoi noi nen script khong doi: font la thu ve 「 va 」 thanh " ". Dau " mo nam sat le phai o cua no, dau " dong
+sat le trai, nen cac dong sau van thut vao dung duoi chu dau tien. Dau （ ） cua loi nghi khong doi.
+
+(v10 so voi v9: sua loi chu bi chong len nhau (nhoe den) trong man hinh BackLog.
+ v9 so voi v8: kerning theo do rong that cua tung chu cai, xuong dong theo tu thay vi cat giua tu.)
+
+Cai dat
+  1. Dong game.
+  2. Sao luu thu muc "ゲームデータ" cua game (it nhat MonochromeWizard.exe, VNMinchoP.ttf, pac\scenario.ypf, pac\ysbin.ypf).
+  3. Chep de 4 file tren (hoac ca thu muc "ゲームデータ" trong goi nay) vao thu muc game.
+     Neu dang dung ban cu hon v10: chep de ca MonochromeWizard_説明書.txt va cac file trong "記念コンテンツ"
+     (chep vao thu muc cung ten cua game).
+  4. KHONG can cai font vao Windows: exe da sua tu nap VNMinchoP.ttf rieng cho game. Font "VN Mincho" cai tu truoc khong con duoc dung.
+
+Luu y
+  - Phai dung MonochromeWizard.exe trong goi (ban da sua: them bo chia khoang cach chu va nap font rieng). Exe goc khong chay dung voi font nay.
+  - Ba file exe, font va scenario.ypf cua v15 phai di cung nhau (bang do rong trong exe, font va cho xuong dong phai khop).
+  - Chua kiem tra save cua v8 co dung tiep duoc khong: neu game bao loi khi load, bat dau lai hoac load tu diem luu moi.
+  - v10 da kiem tra trong game: man hinh doi thoai va BackLog. Chua kiem tra: man hinh lua chon, nhap ten, tu dien (glossary).
+  - v11 - v15 moi duoc kiem tra bang test va anh ve font, chua mo trong game that.
+  - Cac dau cau kieu Nhat khac van ve bang font Nhat nhu truoc: “ ” ‘ ’ ― ・ 。 ～
