@@ -5,23 +5,26 @@ Bản Việt hóa không chính thức (fan translation) cho game
 
 Repo này **không chứa game**. Bạn cần có bản game gốc ver.1.3 của mình; bản vá chỉ thay một số file trong đó.
 
-## Tải về
-
-Vào trang [Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải
-`MonochromeWizard_VietHoa_v16.zip`.
-
 ## Cách cài
 
-1. Đóng game. **Sao lưu** các file sẽ bị ghi đè (chép ra một thư mục khác):
-   `ゲームデータ\MonochromeWizard.exe`, `ゲームデータ\VNMinchoP.ttf` (nếu có),
-   `ゲームデータ\pac\scenario.ypf`, `ゲームデータ\pac\ysbin.ypf`.
-2. Giải nén file zip vào thư mục game (thư mục chứa `ゲームデータ` và `記念コンテンツ`), chọn ghi đè khi được hỏi.
-3. Chạy `ゲームデータ\MonochromeWizard.exe` như bình thường. Font được game tự nạp, không cần cài font vào Windows.
+Không cần cài thêm phần mềm nào.
 
-Bốn file `MonochromeWizard.exe`, `VNMinchoP.ttf`, `pac\scenario.ypf` và `pac\ysbin.ypf` phải đi cùng nhau
-(độ rộng chữ trong exe, font và chỗ xuống dòng trong script khớp với nhau). Muốn gỡ bản Việt hóa, chép lại các file đã sao lưu.
+1. **Kiểm tra game.** Bạn cần bản game gốc **ver.1.3** đã tải và giải nén sẵn. Mở game lên, nếu thanh tiêu đề cửa sổ
+   ghi "Monochrome Wizard ver.1.3" là đúng. Bản vá không dùng được với bản khác.
+2. **Tải bản dịch.** Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
+   `MonochromeWizard_VietHoa_v16.zip` (khoảng 3 MB) ở mục Assets.
+3. **Sao lưu.** Đóng game. Tạo một thư mục mới ở đâu đó, ví dụ `Backup_VietHoa`, rồi chép vào đó 3 file của game:
+   - `ゲームデータ\MonochromeWizard.exe`
+   - `ゲームデータ\pac\scenario.ypf`
+   - `ゲームデータ\pac\ysbin.ypf`
 
-Bản vá chỉ dành cho **ver.1.3**. Theo thông báo của nhà phát hành, save của ver.1.0 không dùng được với các bản sau.
+   Có sao lưu thì muốn quay về bản cũ chỉ cần chép ngược lại.
+4. **Chép bản dịch vào game.** Mở file zip, chọn **Extract All** (Giải nén tất cả) và chọn đúng thư mục game, tức thư mục
+   đang chứa hai thư mục `ゲームデータ` và `記念コンテンツ`. Khi Windows hỏi có ghi đè không, chọn
+   **Replace the files in the destination** (Thay thế). Cách khác: mở zip rồi kéo hai thư mục `ゲームデータ` và
+   `記念コンテンツ` thả vào thư mục game.
+5. **Chạy game** bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Vào New Game hoặc Load Game, thấy chữ
+   tiếng Việt là xong. Không cần cài font vào Windows, game tự nạp font.
 
 ## Bản dịch gồm gì
 
@@ -37,8 +40,13 @@ Bản vá chỉ dành cho **ver.1.3**. Theo thông báo của nhà phát hành, 
   Nếu gặp lỗi, hãy mở [Issues](https://github.com/Foxiary/Monochrome-Wizard/issues) kèm ảnh chụp màn hình.
 - Một lựa chọn rất dài ở BackLog có thể bị ngắt giữa từ ở mép phải.
 - Lựa chọn dài nhất (khoảng 678 px) khá sát hoa văn hai đầu nút.
-- `MonochromeWizard.exe` đã được chỉnh sửa (thêm một đoạn mã để vẽ chữ theo độ rộng thật), nên một số phần mềm diệt virus
-  có thể cảnh báo nhầm.
+- `MonochromeWizard.exe` đã được chỉnh sửa (thêm một đoạn mã để vẽ chữ theo độ rộng thật), nên Windows hoặc phần mềm
+  diệt virus có thể cảnh báo nhầm.
+- Các file `MonochromeWizard.exe`, `VNMinchoP.ttf`, `pac\scenario.ypf` và `pac\ysbin.ypf` phải được cài cùng nhau
+  (độ rộng chữ trong exe, font và chỗ xuống dòng trong script khớp với nhau); đừng chỉ chép một vài file.
+- File `CAI_DAT.txt` nằm lại trong thư mục game sau khi giải nén chỉ là ghi chú thay đổi, có thể xóa.
+- Save của bản vá cũ tải được trong lần thử; save tạo từ bản game tiếng Nhật chưa vá thì chưa kiểm tra. Nếu load save
+  bị lỗi, hãy bắt đầu một save mới. Theo thông báo của nhà phát hành, save của ver.1.0 không dùng được với các bản sau.
 
 Lịch sử thay đổi: xem [CHANGELOG.txt](CHANGELOG.txt).
 
