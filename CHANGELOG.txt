@@ -1,6 +1,54 @@
-Monochrome Wizard - ban Viet hoa v16
+Monochrome Wizard - ban Viet hoa v18
 ====================================
 
+Khac v17 (v18): 3 thay doi.
+
+1) Dau ！ va ？ (dang toan chieu cua tieng Nhat) duoc ve bang font Latin thanh ! va ?.
+
+Co 264 dong kich ban chua ！ hoac ？: phan lon la dong thoai chi gom dau cam than / dau hoi, vi du 「！？」, 「！」, 「……？」 (sheet dich
+khong co o cho nhung dong nay nen game giu nguyen chu Nhat), con lai la ten nguoi noi "？？？". Font tieng Nhat ve ！ ？ to, nam trong
+mot o rong 23 px, cach nhau rat xa (" !  ?  "). Gio font VNMinchoP ve chinh dau ! ? cua font Newsreader voi do rong that (! ~6.8 px, ? ~11.4 px), nen thanh "!?" lien nhau.
+Bang do rong trong exe tu 214 len 216 muc (viec nay chi doi exe va font).
+
+2) Loi thoai dai: game chi hien 3 hang cho moi doan (BackLog cat bo hang thu 4, vi du op1 dong 1333 mat "van de lon."). Neu doan co
+tu 4 hang tro len thi cong cu bo cac ngat dong ma nguoi dich go san trong o (dau \r) va chi ngat khi cham khung, nen phan lon xuong con 3
+hang. 17 doan duoc xu ly (op1 dong 1333, ...; 17 dong trong scenario.ypf doi). Con 19 doan dai den muc dung khong con vua 3 hang
+(4 hang): danh sach trong applysheet_report.csv (cot "message" co chu "takes 4 rows"); can rut gon ban dich o sheet:
+op1 3905, op2 2045, will1 1369 & 2443, will2 3399, will3 1126, will4 1402, will5_sitto 847, reo1 271 & 1020 & 1224, reo3 564,
+reo4 857, thomas1 1949, thomas2 1823, thomas3 1505 & 2145, thomas4 926 & 2406 (so dong = cot line_no cua sheet).
+
+3) Ho va ten nhan vat bi dinh nhau ("TachikiKaren"): tieng Nhat viet lien ho + ten (hai ma \TXSG(101)\TXSG(102) lien tiep) nen o
+op1 dong 1132 ("Toi ten la ...") thanh "TachikiKaren". Cong cu nay tu chen mot dau cach giua hai ma ten dinh nhau, nen ra
+"Tachiki Karen" (chi co dung 1 cho nhu vay trong game; sheet co sua lai cung khong mat). Chi doi scenario.ypf (1 dong).
+
+Cac file doi so voi v17: ゲームデータ\MonochromeWizard.exe, ゲームデータ\VNMinchoP.ttf va ゲームデータ\pac\scenario.ypf (3 file nay phai di cung nhau). Neu da cai v17: chep de 3 file nay.
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
+Chua duoc kiem tra tren game that cua ban. Da kiem tra hinh dang bang anh ve font (khong mo game) va viec ngat dong bang kiem tra tinh tren kich ban; dau ngoac cong cua v17 da duoc xem trong ban sao game rieng.
+
+Chua doi (van ve bang font tieng Nhat): dau gach dai ―― (hien thanh "——"), dau ・ , dau ngoac don toan chieu （ ） quanh loi nghi, ー, ♪.
+
+----- v17 -----
+Khac v16 (v17): 1 thay doi - dau ngoac kep cong “ ” va dau nhay don cong ‘ ’ duoc ve bang font Latin.
+
+Truoc day cac dau nay la ky tu 2 byte (Shift-JIS 0x8165-0x8168) nen game ve bang font tieng Nhat: dau to, nam trong mot o
+rong 23 px, hai ben co khoang trong (vi du: “ Rac ruoi ... xa hoi ” ). Gio font VNMinchoP ve chinh dau cong cua font Newsreader,
+voi do rong that (“ ” ~10 px, ‘ ’ ~6 px) nen dau nam sat chu. Anh huong: cac lua chon (nut chon), cum tu trong ngoac trong
+phan tuong thuat va thoai, BackLog. Sheet tai ve lan nay ("MonochromeWizard_translation_sheet (1).xlsx") giong sheet v16
+ve noi dung (0 o dich thay doi), nen khong co cau chu nao doi.
+
+Do rong dau da doi nen cac dong chua dau “ ” ‘ ’ duoc ngat dong lai: 70 dong o 22 file kich ban (khong dong nao khac doi).
+Bang do rong trong exe tu 210 len 214 muc.
+
+Cac file doi so voi v16: ゲームデータ\MonochromeWizard.exe, ゲームデータ\VNMinchoP.ttf, ゲームデータ\pac\scenario.ypf (3 file nay
+phai di cung nhau). ysbin.ypf, cgsys.ypf va cac file khac giu nguyen. Neu da cai v16: chep de 3 file tren.
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
+Chua duoc kiem tra tren game that cua ban: da thu trong mot ban sao game rieng (man chon, trang thoai co dau “ ”, BackLog).
+
+Chua doi (van ve bang font tieng Nhat): dau gach dai ―― (hien thanh "——") va dau ・ . Dau nhay thang " trong sheet (chi co 4 cho,
+will4_seichou va reo5_seichou) la ky tu 1 byte nen da dung font Latin tu truoc.
+Luu y: o reo5_seichou co chuoi bi hong trong sheet: "“uoc vuong"” (mat chu Q va co dau ngoac kep thua) - nen sua trong sheet.
+
+----- v16 -----
 Khac v15 (v16): 4 thay doi.
 
 1) Chu trong cac lua chon (nut chon) duoc can giua. Truoc day chu nam sat le trai cua nut vi script cua game tinh vi tri

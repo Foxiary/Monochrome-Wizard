@@ -12,7 +12,7 @@ Không cần cài thêm phần mềm nào.
 1. **Kiểm tra game.** Bạn cần bản game gốc **ver.1.3** đã tải và giải nén sẵn. Mở game lên, nếu thanh tiêu đề cửa sổ
    ghi "Monochrome Wizard ver.1.3" là đúng. Bản vá không dùng được với bản khác.
 2. **Tải bản dịch.** Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
-   `MonochromeWizard_VietHoa_v16.zip` (khoảng 9 MB) ở mục Assets.
+   `MonochromeWizard_VietHoa_v18.zip` (khoảng 9 MB) ở mục Assets.
 3. **Sao lưu.** Đóng game. Tạo một thư mục mới ở đâu đó, ví dụ `Backup_VietHoa`, rồi chép vào đó 4 file của game:
    - `ゲームデータ\MonochromeWizard.exe`
    - `ゲームデータ\pac\scenario.ypf`
@@ -33,6 +33,9 @@ Không cần cài thêm phần mềm nào.
   các file chữ trong `記念コンテンツ` và bản hướng dẫn, theo bảng dịch của dự án.
 - Font riêng (Newsreader cho chữ Latin và tiếng Việt), mỗi chữ cái có độ rộng thật thay vì ô vuông cố định.
 - Tự xuống dòng theo từ, dấu nháy kép `"` cho lời thoại, các dòng sau thẳng hàng dưới chữ đầu tiên, chữ trong nút lựa chọn căn giữa.
+  Game chỉ hiện 3 hàng cho mỗi đoạn thoại (BackLog cắt bỏ hàng thứ 4), nên đoạn nào dài hơn thì bỏ các chỗ ngắt dòng gõ
+  sẵn và chỉ xuống hàng khi chạm khung.
+- Dấu ngoặc kép cong “ ” ‘ ’ và dấu `!` `?` được vẽ bằng font Latin, rộng đúng bằng chữ, sát với từ đứng cạnh.
 - Hình ảnh giao diện (`pac\cgsys.ypf`): nhãn của màn config, tiêu đề các màn save, load, BackLog, tips, các chế độ extra,
   5 nút menu ở màn hình chính và phụ đề dưới logo (18 hình) đã được vẽ lại bằng tiếng Việt.
   **Chưa dịch:** logo mở đầu, hộp thoại xác nhận, menu nhanh trong game và ảnh "no data".
@@ -42,6 +45,8 @@ Không cần cài thêm phần mềm nào.
 - Bản này chủ yếu được thử trong một bản sao của game (màn chọn, trang thoại nhiều dòng, BackLog); chưa chơi hết toàn bộ game.
   Nếu gặp lỗi, hãy mở [Issues](https://github.com/Foxiary/Monochrome-Wizard/issues) kèm ảnh chụp màn hình.
 - Một lựa chọn rất dài ở BackLog có thể bị ngắt giữa từ ở mép phải.
+- Khoảng 19 đoạn thoại dịch quá dài, vẫn ra 4 hàng; BackLog chỉ hiện 3 hàng đầu của chúng (danh sách trong `CAI_DAT.txt`).
+- Dấu gạch dài `――`, dấu `・` và ngoặc đơn toàn chiều （ ） quanh lời nghĩ vẫn là dạng chữ Nhật.
 - Lựa chọn dài nhất (khoảng 678 px) khá sát hoa văn hai đầu nút.
 - `MonochromeWizard.exe` đã được chỉnh sửa (thêm một đoạn mã để vẽ chữ theo độ rộng thật), nên Windows hoặc phần mềm
   diệt virus có thể cảnh báo nhầm.
