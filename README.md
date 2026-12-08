@@ -9,23 +9,11 @@ Repo này **không chứa game**. Bạn cần có bản game gốc ver.1.3 của
 
 Không cần cài thêm phần mềm nào.
 
-1. **Kiểm tra game.** Bạn cần bản game gốc **ver.1.3** đã tải và giải nén sẵn. Mở game lên, nếu thanh tiêu đề cửa sổ
-   ghi "Monochrome Wizard ver.1.3" là đúng. Bản vá không dùng được với bản khác.
-2. **Tải bản dịch.** Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
-   `MonochromeWizard_VietHoa_v18.zip` (khoảng 9 MB) ở mục Assets.
-3. **Sao lưu.** Đóng game. Tạo một thư mục mới ở đâu đó, ví dụ `Backup_VietHoa`, rồi chép vào đó 4 file của game:
-   - `ゲームデータ\MonochromeWizard.exe`
-   - `ゲームデータ\pac\scenario.ypf`
-   - `ゲームデータ\pac\ysbin.ypf`
-   - `ゲームデータ\pac\cgsys.ypf`
-
-   Có sao lưu thì muốn quay về bản cũ chỉ cần chép ngược lại.
-4. **Chép bản dịch vào game.** Mở file zip, chọn **Extract All** (Giải nén tất cả) và chọn đúng thư mục game, tức thư mục
-   đang chứa hai thư mục `ゲームデータ` và `記念コンテンツ`. Khi Windows hỏi có ghi đè không, chọn
-   **Replace the files in the destination** (Thay thế). Cách khác: mở zip rồi kéo hai thư mục `ゲームデータ` và
-   `記念コンテンツ` thả vào thư mục game.
-5. **Chạy game** bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Vào New Game hoặc Load Game, thấy chữ
-   tiếng Việt là xong. Không cần cài font vào Windows, game tự nạp font.
+1. Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
+   `MonochromeWizard_VietHoa_v19.zip` (khoảng 9 MB) ở mục Assets.
+2. Giải nén file zip, rồi chép hai thư mục `ゲームデータ` và `記念コンテンツ` trong đó vào thư mục game (thư mục đang chứa
+   hai thư mục cùng tên). Khi Windows hỏi có ghi đè không, chọn **Replace the files in the destination** (Thay thế).
+3. Chạy game bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Không cần cài font vào Windows.
 
 ## Bản dịch gồm gì
 
@@ -35,7 +23,8 @@ Không cần cài thêm phần mềm nào.
 - Tự xuống dòng theo từ, dấu nháy kép `"` cho lời thoại, các dòng sau thẳng hàng dưới chữ đầu tiên, chữ trong nút lựa chọn căn giữa.
   Game chỉ hiện 3 hàng cho mỗi đoạn thoại (BackLog cắt bỏ hàng thứ 4), nên đoạn nào dài hơn thì bỏ các chỗ ngắt dòng gõ
   sẵn và chỉ xuống hàng khi chạm khung.
-- Dấu ngoặc kép cong “ ” ‘ ’ và dấu `!` `?` được vẽ bằng font Latin, rộng đúng bằng chữ, sát với từ đứng cạnh.
+- Dấu ngoặc kép cong “ ” ‘ ’, dấu `!` `?`, ngoặc đơn ( ) quanh lời nghĩ, gạch dài ――, `·`, « » và các chữ số được vẽ bằng
+  font Latin, rộng đúng bằng chữ, sát với từ đứng cạnh.
 - Hình ảnh giao diện (`pac\cgsys.ypf`): nhãn của màn config, tiêu đề các màn save, load, BackLog, tips, các chế độ extra,
   5 nút menu ở màn hình chính và phụ đề dưới logo (18 hình) đã được vẽ lại bằng tiếng Việt.
   **Chưa dịch:** logo mở đầu, hộp thoại xác nhận, menu nhanh trong game và ảnh "no data".
@@ -46,13 +35,13 @@ Không cần cài thêm phần mềm nào.
   Nếu gặp lỗi, hãy mở [Issues](https://github.com/Foxiary/Monochrome-Wizard/issues) kèm ảnh chụp màn hình.
 - Một lựa chọn rất dài ở BackLog có thể bị ngắt giữa từ ở mép phải.
 - Khoảng 19 đoạn thoại dịch quá dài, vẫn ra 4 hàng; BackLog chỉ hiện 3 hàng đầu của chúng (danh sách trong `CAI_DAT.txt`).
-- Dấu gạch dài `――`, dấu `・` và ngoặc đơn toàn chiều （ ） quanh lời nghĩ vẫn là dạng chữ Nhật.
+- Ký tự `♪` (4 chỗ) vẫn là dạng chữ Nhật, vì font Newsreader không có ký tự này.
 - Lựa chọn dài nhất (khoảng 678 px) khá sát hoa văn hai đầu nút.
 - `MonochromeWizard.exe` đã được chỉnh sửa (thêm một đoạn mã để vẽ chữ theo độ rộng thật), nên Windows hoặc phần mềm
   diệt virus có thể cảnh báo nhầm.
 - Các file `MonochromeWizard.exe`, `VNMinchoP.ttf`, `pac\scenario.ypf` và `pac\ysbin.ypf` phải được cài cùng nhau
   (độ rộng chữ trong exe, font và chỗ xuống dòng trong script khớp với nhau); đừng chỉ chép một vài file.
-- File `CAI_DAT.txt` nằm lại trong thư mục game sau khi giải nén chỉ là ghi chú thay đổi, có thể xóa.
+- File `CAI_DAT.txt` trong zip chỉ là ghi chú thay đổi, không cần chép vào game.
 - Save của bản vá cũ tải được trong lần thử; save tạo từ bản game tiếng Nhật chưa vá thì chưa kiểm tra. Nếu load save
   bị lỗi, hãy bắt đầu một save mới. Theo thông báo của nhà phát hành, save của ver.1.0 không dùng được với các bản sau.
 

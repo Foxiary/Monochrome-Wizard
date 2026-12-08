@@ -1,5 +1,34 @@
-Monochrome Wizard - ban Viet hoa v18
+Monochrome Wizard - ban Viet hoa v19
 ====================================
+
+Khac v18 (v19): cac dau toan chieu con lai cua tieng Nhat duoc ve bang font Latin (muc 1-3) va sua loi ngat dong o giua doan (muc 4).
+Chi doi MonochromeWizard.exe, VNMinchoP.ttf va pac\scenario.ypf (ysbin.ypf, cgsys.ypf va cac file chu giu nguyen); khong doi noi dung
+ban dich. Ba file doi phai cai cung nhau.
+
+Game ve chu qua font; cac dau duoi day la ky tu toan chieu cua Shift-JIS nen truoc day dung glyph tieng Nhat trong o rong 23 px
+(chua mot khoang trong lon o mot phia). Gio:
+
+1) Dau ngoac （ ） quanh loi nghi (1239 dong) thanh ( ). Van giu o 23 px nhu dau 「 」: dau mo nam sat le phai o, dau dong sat le trai, nen
+chu van bat dau dung cho cu va cac dong sau van thut vao thang hang duoi chu dau.
+
+2) Dau gach ―― (1137 cho trong loi thoai va dan truyen) thanh gach ngang cua font Newsreader, keo sat hai mep nen hai dau ―― lien thanh
+mot net; moi dau rong khoang 16,8 px thay vi 23 px (nen mot so dong duoc ngat lai).
+
+3) ・ (9 cho) thanh ·, ≪ ≫ (1 dong) thanh « », so toan chieu １ ２ o dau hai dong liet ke (reo5_sitto 1796 va 1797) thanh 1 2.
+＆ va cac so toan chieu trong ten nguoi noi (vi du 不良２＆不良３) chi la khoa tra ten, game khong ve chung; font van doi chung thanh & va 0-9.
+
+Bang do rong trong exe tu 216 len 231 muc (toi da 255). Van con chu Nhat: ♪ (4 cho; font Newsreader khong co ky tu nay).
+
+4) Ngat dong o giua doan. Sheet co cho nguoi dich da go san dau ngat dong (\r) ngay sau mot doan ma tu no da dai hon mot hang; dau ngat
+do chi la cho ngat tay cua ban tieng Nhat (tac gia ngat theo be rong khung, thi du "敷い\rて――") duoc chep sang. Ket qua la game ve
+mot hang ngan o giua doan roi moi xuong hang, vi du op2 dong 1829:
+    "A, nhung chiec giuong la cua nguoi khac, dung khong a? Toi se trai
+    thu gi do                       <- hang cut
+    duoi san roi――"
+Gio dau ngat dong tu go dung sau mot doan da dai hon mot hang bi bo, chu chay lien va chi xuong hang khi cham khung (175 doan; 184 dong
+scenario o 23 file doi so voi v18: 136 dong tu 3 xuong 2 hang, 25 dong van 3 hang nhung chia lai, khong dong nao them hang). Dau ngat
+dong sau mot doan vua mot hang (y cua nguoi dich) van giu; con 78 dau ngat go tay (truoc la 198).
+Van con 19 doan dich dai den muc ra 4 hang (xem v18 o duoi).
 
 Khac v17 (v18): 3 thay doi.
 
