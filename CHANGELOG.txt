@@ -1,7 +1,7 @@
 Monochrome Wizard - ban Viet hoa v16
 ====================================
 
-Khac v15 (v16): 3 thay doi.
+Khac v15 (v16): 4 thay doi.
 
 1) Chu trong cac lua chon (nut chon) duoc can giua. Truoc day chu nam sat le trai cua nut vi script cua game tinh vi tri
    theo "so byte x nua o chu", voi chu Viet con so nay lon hon nut nen bi cat ve 0. Gio moi lua chon (95 lua chon) bat dau
@@ -19,9 +19,15 @@ Khac v15 (v16): 3 thay doi.
    reo5_seichou 27, op2 17, reo4 17, will4 16, ... bonus_1100DL 139, bonus_poll 140, manual 97). Khong co ky tu moi nao
    ngoai bang ky tu thay the (char_map_v7.json giu nguyen).
 
+4) Them ban dich hinh anh giao dien: ゲームデータ\pac\cgsys.ypf. Cac nhan cua man config, tieu de man save/load/BackLog/tips/
+   cac che do extra, 5 nut menu o man hinh chinh va phu de duoi logo la HINH ANH nen khong nam trong script; 18 hinh trong
+   cgsys.ypf da duoc ve lai bang tieng Viet (533 muc trong file, chi 18 hinh nay khac ban goc). Chua dich: logo mo dau,
+   hop thoai xac nhan, menu nhanh trong game, anh "no data".
+
 Cac file doi so voi v15: ゲームデータ\MonochromeWizard.exe, ゲームデータ\VNMinchoP.ttf, ゲームデータ\pac\scenario.ypf,
-ゲームデータ\pac\ysbin.ypf (4 file nay phai di cung nhau), cac file chu trong 記念コンテンツ va MonochromeWizard_説明書.txt.
-Neu da cai v15: chep de 4 file dau (hoac chep ca thu muc ゲームデータ, 記念コンテンツ vao thu muc game).
+ゲームデータ\pac\ysbin.ypf (4 file nay phai di cung nhau), ゲームデータ\pac\cgsys.ypf (file moi, doc lap voi 4 file tren),
+cac file chu trong 記念コンテンツ va MonochromeWizard_説明書.txt.
+Neu da cai v15: chep de 5 file dau (hoac chep ca thu muc ゲームデータ, 記念コンテンツ vao thu muc game).
 Thu muc build_data chi de dung lai khi dung ban (bang ky tu thay the va do rong chu); KHONG chep vao game.
 Chua duoc kiem tra tren game that cua ban: da thu trong mot ban sao game rieng (man chon, trang thoai 3 dong, BackLog).
 
