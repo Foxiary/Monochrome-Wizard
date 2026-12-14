@@ -1,5 +1,24 @@
-Monochrome Wizard - ban Viet hoa v21
+Monochrome Wizard - ban Viet hoa v22
 ====================================
+
+Khac v21 (v22): bo dau ngoac kep ngoai cung cua moi cau thoai (muc 1) va dau nhay don ‘ ’ trong cau doi thanh nhay kep “ ” (muc 2).
+Doi VNMinchoP.ttf, pac\scenario.ypf va hai file chu 記念コンテンツ\記念SS\800DL記念SS.txt, 人気投票御礼SS.txt; MonochromeWizard.exe, pac\ysbin.ypf,
+pac\cgsys.ypf giu nguyen nhu v21 (bang do rong chu khong doi). Chep de len ban v21; VNMinchoP.ttf va scenario.ypf nen cai cung nhau.
+
+1) Bo dau ngoac kep ngoai cung. Trong script, moi cau thoai la "Ten nguoi noi" + 「loi thoai」 va game can dau 「 de tim ten nguoi noi va
+   thut dong, nen script van giu 「 」; chi co font ve chung thanh ky tu trong (buildfont.py --hide-brackets, thay cho --bracket-quotes cua
+   v21 ve chung thanh dau "). Ket qua: loi thoai khong con dau " o dau va cuoi. Dong dau cua mot loi thoai bat dau thut vao mot o (23 px),
+   dung cho cac dong tiep theo da thut, nen khoi thoai thut vao mot chut so voi doan van ke. Dong tu nghi (  ) giu nguyen. Khoang 264
+   dong chi co 「！？」, 「！」... nay chi hien dau ! ?. Ap dung ca trong BackLog.
+2) Nhay don doi thanh nhay kep. 38 o dich dung ‘ ’ de trich mot cum tu trong cau (40 cap), nay la “ ”: will2 9 o, will5_sitto 5, thomas4 3,
+   will5_seichou 2, will3 1, will4_seichou 1, will4_sitto_3p 1, thomas2 1, thomas3 1 (24 dong trong game) va bonus_poll 8, bonus_800DL 6
+   (hai file chu). Do khong con dau " ngoai cung nen cum tu trich trong cau chi con mot lop dau “ ”. Ban dung v22 lay tu mot
+   ban sao sheet da doi (MonochromeWizard_translation_sheet_v22.xlsx); sheet tren Google cung da duoc doi nhu vay (Tim va thay trong cot vi_text), nen cac ban xuat sau nay giu dung dau “ ”.
+
+So doan chia hai khung van la 24, cung cho cat nhu v21 (chi 24 dong kich ban va 14 dong trong hai file chu doi so voi v21).
+Chua duoc kiem tra tren game that cua ban: can xem loi thoai o dau cau khong con dau ", khoi thoai co thut vao hop ly khong, BackLog,
+va cac cau co cum tu trong “ ” (vi du tab will2, dong sheet 50, 765, 912).
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
 
 Khac v20 (v21): chu cach nhau xa hon mot chut de hai chu "ll" khong dinh vao nhau (muc 1) va doan thoai qua dai duoc chia thanh hai
 khung thoai lien tiep thay vi bi cat o hang thu 4 (muc 2).
