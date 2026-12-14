@@ -10,7 +10,7 @@ Repo này **không chứa game**. Bạn cần có bản game gốc ver.1.3 của
 Không cần cài thêm phần mềm nào.
 
 1. Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
-   `MonochromeWizard_VietHoa_v20.zip` (khoảng 9 MB) ở mục Assets.
+   `MonochromeWizard_VietHoa_v21.zip` (khoảng 9 MB) ở mục Assets.
 2. Giải nén file zip, rồi chép hai thư mục `ゲームデータ` và `記念コンテンツ` trong đó vào thư mục game (thư mục đang chứa
    hai thư mục cùng tên). Khi Windows hỏi có ghi đè không, chọn **Replace the files in the destination** (Thay thế).
 3. Chạy game bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Không cần cài font vào Windows.
@@ -19,10 +19,12 @@ Không cần cài thêm phần mềm nào.
 
 - Lời thoại, lời nghĩ, lời dẫn, các lựa chọn, tên màn và ending, hộp thoại hệ thống, dòng ghi lựa chọn trong BackLog,
   các file chữ trong `記念コンテンツ` và bản hướng dẫn, theo bảng dịch của dự án.
-- Font riêng (Newsreader cho chữ Latin và tiếng Việt), mỗi chữ cái có độ rộng thật thay vì ô vuông cố định.
+- Font riêng (Newsreader cho chữ Latin và tiếng Việt), mỗi chữ cái có độ rộng thật thay vì ô vuông cố định, và giữa hai chữ
+  luôn có khe tối thiểu khoảng 2 px để viền đen của game không nuốt nét chữ đứng trước (ví dụ "ll").
 - Tự xuống dòng theo từ, dấu nháy kép `"` cho lời thoại, các dòng sau thẳng hàng dưới chữ đầu tiên, chữ trong nút lựa chọn căn giữa.
   Game chỉ hiện 3 hàng cho mỗi đoạn thoại (BackLog cắt bỏ hàng thứ 4), nên đoạn nào dài hơn thì bỏ các chỗ ngắt dòng gõ
-  sẵn và chỉ xuống hàng khi chạm khung.
+  sẵn và chỉ xuống hàng khi chạm khung. Đoạn nào sau đó vẫn dài hơn 3 hàng (24 đoạn) được chia thành hai khung thoại liên tiếp,
+  tên người nói và dấu ngoặc được viết lại ở khung sau.
 - Dấu ngoặc kép cong “ ” ‘ ’, dấu `!` `?`, ngoặc đơn ( ) quanh lời nghĩ, gạch dài ――, `·`, « » và các chữ số được vẽ bằng
   font Latin, rộng đúng bằng chữ, sát với từ đứng cạnh.
 - Tên người nói dài được vẽ đủ độ rộng, cửa sổ Thuật ngữ có chữ đều và tự xuống dòng giữa các từ, các thông báo của chính game
@@ -39,7 +41,10 @@ Không cần cài thêm phần mềm nào.
 - Các hình mới của v20 (nút menu, nút màn Extra và Save/Load, hộp thoại xác nhận) mới được kiểm tra dưới dạng file ảnh,
   chưa được xem trong game; nếu chữ lệch hoặc khó đọc, hãy báo kèm ảnh chụp màn hình.
 - Một lựa chọn rất dài ở BackLog có thể bị ngắt giữa từ ở mép phải.
-- Khoảng 19 đoạn thoại dịch quá dài, vẫn ra 4 hàng; BackLog chỉ hiện 3 hàng đầu của chúng (danh sách trong `CAI_DAT.txt`).
+- Việc chia 24 đoạn thoại quá dài thành hai khung (danh sách trong `CAI_DAT.txt`) mới được kiểm tra bằng công cụ, chưa xem trong game:
+  nếu khung thứ hai hiện sai (tên người nói, dấu ngoặc, phải bấm chuột để sang khung sau) hoặc BackLog ghi lạ, hãy báo kèm ảnh chụp.
+- Save tạo bằng bản cũ ở những script có đoạn được chia, lưu **sau** chỗ chia, có thể tải lệch vị trí (chưa biết game lưu vị trí theo
+  dòng hay theo cách khác); nếu vậy hãy bắt đầu một save mới.
 - Ký tự `♪` (4 chỗ) vẫn là dạng chữ Nhật, vì font Newsreader không có ký tự này.
 - Lựa chọn dài nhất (khoảng 678 px) khá sát hoa văn hai đầu nút.
 - `MonochromeWizard.exe` đã được chỉnh sửa (thêm một đoạn mã để vẽ chữ theo độ rộng thật), nên Windows hoặc phần mềm

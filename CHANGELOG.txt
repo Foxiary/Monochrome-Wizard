@@ -1,5 +1,35 @@
-Monochrome Wizard - ban Viet hoa v20
+Monochrome Wizard - ban Viet hoa v21
 ====================================
+
+Khac v20 (v21): chu cach nhau xa hon mot chut de hai chu "ll" khong dinh vao nhau (muc 1) va doan thoai qua dai duoc chia thanh hai
+khung thoai lien tiep thay vi bi cat o hang thu 4 (muc 2).
+Doi MonochromeWizard.exe, VNMinchoP.ttf, pac\scenario.ypf va pac\ysbin.ypf; pac\cgsys.ypf, cac file chu trong 記念コンテンツ va
+ゲームデータ\MonochromeWizard_説明書.txt giu nguyen nhu v20. Ban dich (sheet) khong doi so voi v20, khong rut gon cau nao.
+MonochromeWizard.exe, VNMinchoP.ttf, scenario.ypf va ysbin.ypf phai cai cung nhau (do rong chu, font va cho xuong dong khop nhau). Neu da cai
+v20: chep de 4 file nay.
+
+1) Khoang cach giua cac chu. Game ve moi ky tu thanh nhieu lan chong len nhau (vien den xung quanh), lan lap lai tung ky tu mot, nen vien
+   den cua chu sau an mat mep chu truoc khi hai chu qua sat nhau: "ll" dinh thanh mot gach. Voi do rong chu cua v19-v20,
+   khoang 45% cac cap chu trong truyen cach nhau duoi 1 px. Gio moi chu duoc them khoang trong sao cho khe giua hai chu toi thieu 2 px
+   (buildfont.py --min-gap 2.0, chi ap dung cho chu cai). Chu rong hon khoang 5%, nen cach xuong dong doi (applysheet dung bang do rong moi).
+   Font moi bo di 6 chu Han (境宜専必権環) ma khong van ban nao cua game hien.
+
+2) Doan thoai dai chia thanh hai khung. Game chi hien 3 hang cho moi khung (BackLog cat bo hang thu 4). Trong v20 co 19 doan dich dai
+   den muc ra 4 hang; voi chu rong hon cua muc 1 la 24 doan. Gio khi mot doan van con hon 3 hang sau khi da bo cac ngat dong go san, cong cu
+   chia no thanh 2 khung (toi da 4): trong script, dong chu thanh 2 dong chu, giua co mot dong trong (cho game doi bam chuot), ten nguoi
+   noi va dau ngoac mo duoc viet lai o khung sau. Cho cat uu tien cuoi cau (. ? !), roi sau dau phay hoac "...", cuoi cung moi la giua hai
+   tu; khung dau duoc lap day het co the (phan du chuyen sang khung sau) va tranh de khung cuoi chi con mot hai chu le. Dau “ ” bi cat giua
+   duoc dong lai o khung dau va mo lai o khung sau. Giong noi (\VO) chi nam o khung dau.
+   24 doan duoc chia (ten tab, dong trong sheet, so hang moi khung): op1 2508 (2+2), op1 3905 (2+2), op2 1291 (2+2), op2 2045 (2+2), will1 1369 (1+3), will1 2443 (2+2), will2 3399 (2+3), will3 1126 (3+2), will4 1402 (1+3), will5_sitto 227 (2+2), will5_sitto 847 (2+3), reo1 271 (2+2), reo1 1020 (3+2), reo1 1224 (2+2), reo2 796 (1+3), reo3 564 (2+2), reo4 857 (1+3), thomas1 1949 (2+3), thomas2 1823 (2+2), thomas3 1499 (2+2), thomas3 1505 (3+2), thomas3 2145 (2+2), thomas4 926 (1+3), thomas4 2406 (2+2).
+   Cac dong con lai trong script lui xuong 2 dong cho moi doan duoc chia (cac lenh nhay dung ten nhan #, khong dung so dong); cong cu da doc lai
+   toan bo script sau khi ghi va thay dung ban dich o dung cho. Tao lai: applysheet.py them tuy chon --split-long (cung --wrap); khong dung
+   tuy chon nay thi nhu v20 (doan dai ra 4 hang, BackLog cat hang cuoi).
+
+Chua duoc kiem tra tren game that cua ban. Muc 1 da thu trong mot ban sao cua game (Will, William, Valladis, Hello deu tach roi, dong van
+nam trong khung). Muc 2 chi duoc kiem tra bang cong cu; can xem trong game: khung thu hai co hien dung (ten nguoi noi, dau ngoac, bam chuot
+sang khung sau), BackLog ghi hai muc, giong noi cua doan bi chia. Save tao bang v20 o nhung script co doan chia, luu SAU cho chia, co the
+tai lech vi tri (chua biet game luu vi tri theo dong hay theo cach khac); neu vay hay bat dau save moi.
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
 
 Khac v19 (v20): ban dich moi (muc 1), sua loi game dung o reo1 (2), ten nguoi noi dai (3), cua so Thuat ngu (4), hinh anh giao dien (5)
 va cac thong bao cua chinh game (6).
