@@ -1,5 +1,47 @@
-Monochrome Wizard - ban Viet hoa v19
+Monochrome Wizard - ban Viet hoa v20
 ====================================
+
+Khac v19 (v20): ban dich moi (muc 1), sua loi game dung o reo1 (2), ten nguoi noi dai (3), cua so Thuat ngu (4), hinh anh giao dien (5)
+va cac thong bao cua chinh game (6).
+Doi MonochromeWizard.exe, pac\scenario.ypf, pac\ysbin.ypf, pac\cgsys.ypf, cac file chu trong 記念コンテンツ va ゲームデータ\MonochromeWizard_説明書.txt.
+VNMinchoP.ttf giu nguyen. MonochromeWizard.exe, VNMinchoP.ttf, scenario.ypf va ysbin.ypf phai cai cung nhau. Neu da cai v19: chep de len.
+
+1) Ban dich moi (sheet tai ve luc 18:00 ngay 14/12): 857 o dich thay doi o 27 tab (23 tab kich ban, bonus_1100DL, bonus_600DL,
+   bonus_poll, manual). 420 o doi cau chu (nhieu cho doi cach xung ho, vi du "may/tao" thanh "cau/toi", "anh" thanh "cau"; thomas3 139 o,
+   will4_seichou 109, will5_seichou 78, ...), 429 o chi doi khoang trang (vi du them cach sau dau "..."; bonus_poll 142, bonus_1100DL 139,
+   manual 84). Trong game: 491 dong kich ban o 23 file doi (chua tinh dong sua o muc 2), 4 file chu trong 記念コンテンツ va ban huong dan.
+   Khong co ky tu moi nao ngoai bang ky tu thay the (char_map_v7.json giu nguyen), nen font va bang do rong trong exe khong doi.
+   Van con 19 doan dich dai den muc ra 4 hang (cung danh sach nhu v19; xem v18 o duoi).
+
+2) Sua loi game dung o reo1. Trong v19, den dong 971 cua reo1 (tuyen Leo) game bao loi "scenario\reo1.txt 972行目 ルビ記述エラーです" roi
+   dung. Do la cho duy nhat trong game co chu furigana (≪所以／ゆえん≫); sheet dich la "≪ly do/ly do≫" nen game khong doc duoc, va chi game
+   goc moi ve chu doc phia tren chu Nhat. Gio furigana duoc rut ve chu chinh ("ly do") khi ap sheet.
+
+3) Ten nguoi noi dai. Ten dai hon 8 byte (22 trong 47 ten, vi du "Ten luu manh 1") truoc day bi game ve bop lai theo so byte (o chu =
+   184 / so byte, toi thieu 16 px) va day lech sang phai, ten dai bi cat mat. Gio ten duoc ve tu mep trai khung voi do rong that cua tung
+   chu; chi ten nao rong hon 208 px moi bi thu hep cho vua (khung ten cat o khoang 217 px). Cac ten dai nhat (24-26 byte) van bi bop
+   con khoang 65%; dich ngan hon trong sheet (tab Names) thi doc de hon.
+
+4) Cua so Thuat ngu (tips). Ba loi: (a) mo ta duoc ve tung chu mot voi buoc co dinh 18 px (cua chu Han) nen chu cach nhau rat xa; gio
+   buoc la 10 px. (b) game tu xuong dong sau 33 chu moi hang (so go san trong script man hinh), nen doan dich bi ngat o giua tu; gio moi
+   hang chua toi da 68 chu va applysheet tu ngat hang giua cac tu (21 cho). (c) tieu de trong danh sach bi cat o khoang 200 px (hinh nut
+   rong 210 px); gio co chu cua danh sach tu thu nho cho vua (co 14). Doi trong ysbin.ypf (yst00127, yst00190, yst00268).
+
+5) Hinh anh giao dien (pac\cgsys.ypf, tu 18 len 48 hinh). Them: 8 nut cua menu trong game (Luu game, Tai game, Lich su hoi thoai, Cai
+   dat game, Thuat ngu, Den lua chon tiep theo / truoc, Ve man hinh tieu de; moi nut co hinh thuong, hinh vo hieu), 3 nut cua man Extra
+   (Thu vien, Ket thuc, Hoi tuong canh), 3 nut nho o duoi man Save/Load (Thoat, Hoi tuong, Tieu de) va 8 hop thoai xac nhan (thoat game,
+   ve man hinh tieu de, nhay toi / quay lai lua chon truoc, xoa du lieu save, Luu nhanh, Tai nhanh, khoi phuc cai dat mac dinh).
+   Dong chu Anh nho o duoi moi nut (SaveGame, Config, ...) giu nguyen. Cac hinh nay moi duoc xem duoi dang file anh; chua duoc xem
+   trong game (hop thoai xac nhan chua tung hien trong game).
+
+6) Cac thong bao cua chinh game (ysbin.ypf, 8 chuoi) sang tieng Anh khong dau: menu o khay he thong (Exit / Restore / Close), cau hoi
+   khoi phuc kich co cua so va tieu de hop thong tin phien ban, 3 loi khi khoi dong (mau man hinh, am thanh, file chi doc).
+
+Chua dich: video mo dau (op_movie.mpg), anh "no data", dong chu katakana nho duoi ten trong anh nhan vat o man hoi tuong canh
+(chu y giu nguyen; anh cua Leo ghi "Reo"), va ♪ (4 cho).
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
+Chua duoc kiem tra tren game that cua ban. Muc 3 va 4 da duoc thu trong mot ban sao cua game (ten nguoi noi, cua so Thuat ngu); muc 1, 2
+va 5 chi duoc kiem tra bang cong cu (ban dich moi: khong dong nao bi bo, khong co ky tu ngoai bang ky tu thay the; hinh anh: xem file anh).
 
 Khac v18 (v19): cac dau toan chieu con lai cua tieng Nhat duoc ve bang font Latin (muc 1-3) va sua loi ngat dong o giua doan (muc 4).
 Chi doi MonochromeWizard.exe, VNMinchoP.ttf va pac\scenario.ypf (ysbin.ypf, cgsys.ypf va cac file chu giu nguyen); khong doi noi dung

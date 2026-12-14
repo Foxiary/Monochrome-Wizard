@@ -10,7 +10,7 @@ Repo này **không chứa game**. Bạn cần có bản game gốc ver.1.3 của
 Không cần cài thêm phần mềm nào.
 
 1. Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
-   `MonochromeWizard_VietHoa_v19.zip` (khoảng 9 MB) ở mục Assets.
+   `MonochromeWizard_VietHoa_v20.zip` (khoảng 9 MB) ở mục Assets.
 2. Giải nén file zip, rồi chép hai thư mục `ゲームデータ` và `記念コンテンツ` trong đó vào thư mục game (thư mục đang chứa
    hai thư mục cùng tên). Khi Windows hỏi có ghi đè không, chọn **Replace the files in the destination** (Thay thế).
 3. Chạy game bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Không cần cài font vào Windows.
@@ -25,14 +25,19 @@ Không cần cài thêm phần mềm nào.
   sẵn và chỉ xuống hàng khi chạm khung.
 - Dấu ngoặc kép cong “ ” ‘ ’, dấu `!` `?`, ngoặc đơn ( ) quanh lời nghĩ, gạch dài ――, `·`, « » và các chữ số được vẽ bằng
   font Latin, rộng đúng bằng chữ, sát với từ đứng cạnh.
-- Hình ảnh giao diện (`pac\cgsys.ypf`): nhãn của màn config, tiêu đề các màn save, load, BackLog, tips, các chế độ extra,
-  5 nút menu ở màn hình chính và phụ đề dưới logo (18 hình) đã được vẽ lại bằng tiếng Việt.
-  **Chưa dịch:** logo mở đầu, hộp thoại xác nhận, menu nhanh trong game và ảnh "no data".
+- Tên người nói dài được vẽ đủ độ rộng, cửa sổ Thuật ngữ có chữ đều và tự xuống dòng giữa các từ, các thông báo của chính game
+  (menu ở khay hệ thống, vài thông báo lỗi khi khởi động) bằng tiếng Anh không dấu.
+- Hình ảnh giao diện (`pac\cgsys.ypf`, 48 hình): nhãn của màn config, tiêu đề các màn save, load, BackLog, tips, các chế độ extra,
+  5 nút menu ở màn hình chính và phụ đề dưới logo, 8 nút của menu trong game, 3 nút của màn Extra, 3 nút nhỏ ở màn Save/Load
+  và 8 hộp thoại xác nhận đã được vẽ lại bằng tiếng Việt.
+  **Chưa dịch:** logo mở đầu (video), ảnh "no data" và dòng katakana nhỏ dưới tên nhân vật ở màn hồi tưởng cảnh.
 
 ## Lưu ý và lỗi đã biết
 
 - Bản này chủ yếu được thử trong một bản sao của game (màn chọn, trang thoại nhiều dòng, BackLog); chưa chơi hết toàn bộ game.
   Nếu gặp lỗi, hãy mở [Issues](https://github.com/Foxiary/Monochrome-Wizard/issues) kèm ảnh chụp màn hình.
+- Các hình mới của v20 (nút menu, nút màn Extra và Save/Load, hộp thoại xác nhận) mới được kiểm tra dưới dạng file ảnh,
+  chưa được xem trong game; nếu chữ lệch hoặc khó đọc, hãy báo kèm ảnh chụp màn hình.
 - Một lựa chọn rất dài ở BackLog có thể bị ngắt giữa từ ở mép phải.
 - Khoảng 19 đoạn thoại dịch quá dài, vẫn ra 4 hàng; BackLog chỉ hiện 3 hàng đầu của chúng (danh sách trong `CAI_DAT.txt`).
 - Ký tự `♪` (4 chỗ) vẫn là dạng chữ Nhật, vì font Newsreader không có ký tự này.
@@ -55,7 +60,7 @@ Các công cụ dùng để trích chữ của game, áp bảng dịch, vẽ fon
 ## Bản quyền
 
 - Monochrome Wizard là sản phẩm của Dusk. Đây là bản dịch của người hâm mộ, không liên kết với nhà phát hành.
-  Hãy mua và chơi bản game gốc. `pac\cgsys.ypf` là file hình ảnh giao diện của game, trong đó 18 hình được chỉnh lại chữ;
+  Hãy mua và chơi bản game gốc. `pac\cgsys.ypf` là file hình ảnh giao diện của game, trong đó 48 hình được chỉnh lại chữ;
   hình ảnh vẫn thuộc về Dusk.
 - `VNMinchoP.ttf` là bản ghép đã chỉnh sửa của Newsreader 14pt Regular (© The Newsreader Project Authors) và
   Source Han Serif CN Regular (© Adobe), cả hai theo SIL Open Font License 1.1; chi tiết trong `VNMinchoP-NOTICE.txt`
