@@ -1,5 +1,26 @@
-Monochrome Wizard - ban Viet hoa v22
+Monochrome Wizard - ban Viet hoa v23
 ====================================
+
+Khac v22 (v23): ban dich moi (muc 1) va them chu hoa Ì vao font (muc 2).
+Doi MonochromeWizard.exe, VNMinchoP.ttf, pac\scenario.ypf, pac\ysbin.ypf, cac file chu trong 記念コンテンツ va ゲームデータ\MonochromeWizard_説明書.txt;
+pac\cgsys.ypf giu nguyen nhu v22. MonochromeWizard.exe, VNMinchoP.ttf, scenario.ypf va ysbin.ypf phai cai cung nhau. Neu da cai v22: chep de.
+
+1) Ban dich moi (sheet tai ve luc 23:36 ngay 15/12): 1505 o dich thay doi o 32 tab (1465 o doi cau chu, 40 o chi doi khoang trang). Nhieu nhat:
+   will4_seichou 224 o, reo1 143, op1 119, will5_seichou 90, thomas1 86, thomas3 81, thomas4 65, reo3 62, thomas5 62, will2 59. Trong game: khoang
+   1430 dong kich ban o 26 file doi, 4 file chu trong 記念コンテンツ va ban huong dan doi. Doan chia hai khung (v21) gio la 25 doan: them thomas1
+   3626 va will5_seichou 2950, thomas3 1505 khong con phai chia.
+   Hai cho trong sheet duoc sua khi dung ban (sheet cua ban khong doi, nen nho sua tren Google Sheet): (a) 25 o van con dau nhay don ‘ ’
+   (will2 1, will3 1, will4_seichou 1, will4_sitto_3p 1, will5_seichou 1, will5_sitto 5, bonus_800DL 7, bonus_poll 8) duoc doi thanh “ ” nhu v22;
+   (b) tab will1, dong game 979 ("Neu la mo, thi day la giac mo dep lau lam roi minh moi duoc thay...") co dau ( ) go san quanh cau nghi, ma game
+   tu them dau ngoac nen se hien ((...)): da bo cap ( ) go san.
+
+2) Chu hoa Ì. Tab thomas4, dong game 1564 (loi nghi "VÌEMĐANGMANGCONCỦAANH...") co chu Ì hoa ma bang ky tu thay the (char_map_v7) va font
+   chua co, nen dong do giu nguyen tieng Nhat. Chu Ì duoc them vao bang (char_map_v8.json: Ì thanh chu Han 俔, ma Shift-JIS 0x98D5, khong dung
+   trong game goc), font (them dung 1 chu, cac chu khac khong doi) va bang do rong trong exe (74 muc chu 2 byte, tu 73). Do rong cac chu khac khong doi.
+
+Chua duoc kiem tra tren game that cua ban: moi duoc kiem tra bang cong cu (cong cu doc lai moi file sau khi ghi; 23224 dong ban dich duoc ap,
+khong dong nao bi bo; font chi them dung 1 chu so voi v22). Can xem trong game dong thomas4 1564 (chu Ì), va cac doan chia hai khung moi.
+Thu muc build_data chi de dung lai khi dung ban; KHONG chep vao game.
 
 Khac v21 (v22): bo dau ngoac kep ngoai cung cua moi cau thoai (muc 1) va dau nhay don ‘ ’ trong cau doi thanh nhay kep “ ” (muc 2).
 Doi VNMinchoP.ttf, pac\scenario.ypf va hai file chu 記念コンテンツ\記念SS\800DL記念SS.txt, 人気投票御礼SS.txt; MonochromeWizard.exe, pac\ysbin.ypf,

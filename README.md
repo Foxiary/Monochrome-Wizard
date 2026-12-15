@@ -10,7 +10,7 @@ Repo này **không chứa game**. Bạn cần có bản game gốc ver.1.3 của
 Không cần cài thêm phần mềm nào.
 
 1. Vào [trang Releases](https://github.com/Foxiary/Monochrome-Wizard/releases/latest) và tải file
-   `MonochromeWizard_VietHoa_v22.zip` (khoảng 9 MB) ở mục Assets.
+   `MonochromeWizard_VietHoa_v23.zip` (khoảng 9 MB) ở mục Assets.
 2. Giải nén file zip, rồi chép hai thư mục `ゲームデータ` và `記念コンテンツ` trong đó vào thư mục game (thư mục đang chứa
    hai thư mục cùng tên). Khi Windows hỏi có ghi đè không, chọn **Replace the files in the destination** (Thay thế).
 3. Chạy game bằng `ゲームデータ\MonochromeWizard.exe` như bình thường. Không cần cài font vào Windows.
